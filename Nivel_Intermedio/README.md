@@ -14,6 +14,7 @@ El cronograma completo, con las fechas y lo que se entrega cada semana, está en
 | 6 | [sem06_perceptron_mlp.ipynb](clases/sem06_perceptron_mlp.ipynb) | Del perceptrón a la red multicapa: la regla del perceptrón, XOR, propagación hacia adelante en papel y en matrices; sigmoide, tanh y ReLU; por qué importa la no linealidad |
 | 7 | [sem07_backpropagation.ipynb](clases/sem07_backpropagation.ipynb) | Backpropagation: el grafo computacional, gradiente que llega × derivada local, la vuelta en papel por una red pequeña, las fórmulas con matrices, comprobación del gradiente y un MLP entrenado con nuestro propio gradiente |
 | 8 | [sem08_pytorch.ipynb](clases/sem08_pytorch.ipynb) | PyTorch: tensores, `autograd`, `nn.Module`, `Dataset` y `DataLoader`, el bucle de entrenamiento de cinco líneas; MNIST; CPU vs GPU |
+| 9 | [sem09_perdidas_inicializacion_batchnorm.ipynb](clases/sem09_perdidas_inicializacion_batchnorm.ipynb) | Seminario de estudiantes: funciones de pérdida (MSE, MAE, entropía cruzada), inicialización de pesos (Xavier, He) y *batch norm*; guion, demos, referencias y preguntas para cada grupo |
 
 ## Tareas
 
