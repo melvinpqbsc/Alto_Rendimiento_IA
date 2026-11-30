@@ -144,8 +144,8 @@ Objetivo: en 5 sesiones (herramientas + 4 de repaso), asegurar que todos tengan 
 | 7 | 18 nov | **Backpropagation.** La clase que no se debe delegar. Regla de la cadena sobre un grafo computacional pequeño, despacio, en la pizarra. | [A] | **B3** |
 | 8 | 25 nov | **PyTorch**: tensores, `autograd`, `nn.Module`, `DataLoader`, el bucle de entrenamiento de 5 líneas, CPU vs GPU. | [A] | **P1: Motor de diferenciación automática desde cero** (estilo micrograd, entrenar un MLP sobre "two moons") |
 | 9 | 2 dic | **Funciones de pérdida, inicialización, batch norm.** Seminarios: MSE vs MAE vs entropía cruzada; inicialización de pesos; batch norm. | [C] | **P2: MLP sobre Fashion-MNIST + tabla de ablación** (una variable a la vez) |
-| 10 | 9 dic | **Entrenar bien**: SGD, mini-batch, momentum, Adam/AdamW, tasas de aprendizaje y *schedules*; dropout, weight decay, early stopping. | [A] | **P3: Carrera de optimizadores** (SGD / momentum / Adam / AdamW, un gráfico, un párrafo) |
-| 11 | 16 dic | **Sprint 1**: el mejor modelo que se pueda entrenar en 15 minutos de GPU, evaluado con un conjunto de prueba oculto. Luego, retrospectiva + presentación del plan del receso. | [D] | Sprint 1 |
+| 10 | 9 dic | **Entrenar bien**: SGD, mini-batch, momentum, Adam/AdamW, tasas de aprendizaje y *schedules*; dropout, weight decay, early stopping. | [A] | Cuota semanal |
+| 11 | 16 dic | **Sprint 1**: el mejor modelo que se pueda entrenar en 15 minutos de GPU, evaluado con un conjunto de prueba oculto. Luego, retrospectiva + presentación del plan del receso. | [D] | **P3: Carrera de optimizadores** (SGD / momentum / Adam / AdamW, un gráfico, un párrafo) · Sprint 1 |
  
 ### Receso de fin de año (17 dic – 2 feb): asincrónico, con seguimiento público
  
