@@ -672,7 +672,9 @@ class Grafica(Elemento):
 
 
 class _Ejes(Elemento):
-    """Base de Histograma y Dispersion: un panel blanco con ejes, marcas y leyenda en la caja (x, y, w, h)."""
+    """Base de Histograma y Dispersion: un panel blanco con ejes, marcas y leyenda en la caja (x, y, w, h).
+    Una marca de marcas_y puede ser un par (valor, texto con marcado), para escribirla de otra forma: en una escala
+    logarítmica, (-5, "$10^{-5}$"). Esas marcas son más anchas: sin etiqueta_y, que quedaría encima."""
 
     def _preparar(self, x, y, w, h, rx, ry, marcas_x, marcas_y, etiqueta_x, etiqueta_y, nombres, colores):
         self.caja, self.rx, self.ry = (x, y, w, h), rx, ry
@@ -713,9 +715,14 @@ class _Ejes(Elemento):
             d.line((px, y + h, px, y + h + 10), fill=GRIS, width=3)
             d.text((px, y + h + 14), f"{v:g}", font=f, fill=GRIS, anchor="mt")
         for v in self.marcas_y:
+            v, texto = v if isinstance(v, tuple) else (v, None)
             _, py = self._a_pantalla(self.rx[0], v)
             d.line((x - 10, py, x, py), fill=GRIS, width=3)
-            d.text((x - 16, py), f"{v:g}", font=f, fill=GRIS, anchor="rm")
+            if texto is None:
+                d.text((x - 16, py), f"{v:g}", font=f, fill=GRIS, anchor="rm")
+            else:
+                ancho, alto = medir_texto(texto, 24)
+                dibujar_texto(d, x - 16 - ancho, py - alto / 2, texto, 24, GRIS)
         if self.etiqueta_x:
             dibujar_texto(d, x + w / 2, y + h + 48, self.etiqueta_x, 28, TINTA, alinear="centro")
         if self.etiqueta_y:
@@ -1106,10 +1113,22 @@ PRONUNCIACION = {
     "torchvision": "torch visión",
     "logits": "lóyits",
     "CPU": "ce pe u",
-    "batch norm": "bach nórm",
+    "batch norm": "bátch nórm",
     "keepdim": "kip dim",
     "Facebook": "Féisbuk",
     "T4": "te cuatro",
+    "MAE": "eme a e",
+    "MSE": "eme ese e",
+    "He": "Jé",
+    "Xavier": "Ksavié",
+    "Ioffe": "Ióffe",
+    "Szegedy": "Ségedi",
+    "layer norm": "léyer nórm",
+    "dropout": "dróp-aut",
+    "early stopping": "érli stóping",
+    "unsqueeze": "an-skuís",
+    "apply": "aplái",
+    "eval": "ivál",
 }
 
 
