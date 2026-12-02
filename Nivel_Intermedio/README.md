@@ -15,6 +15,7 @@ El cronograma completo, con las fechas y lo que se entrega cada semana, está en
 | 7 | [sem07_backpropagation.ipynb](clases/sem07_backpropagation.ipynb) | Backpropagation: el grafo computacional, gradiente que llega × derivada local, la vuelta en papel por una red pequeña, las fórmulas con matrices, comprobación del gradiente y un MLP entrenado con nuestro propio gradiente |
 | 8 | [sem08_pytorch.ipynb](clases/sem08_pytorch.ipynb) | PyTorch: tensores, `autograd`, `nn.Module`, `Dataset` y `DataLoader`, el bucle de entrenamiento de cinco líneas; MNIST; CPU vs GPU |
 | 9 | [sem09_perdidas_inicializacion_batchnorm.ipynb](clases/sem09_perdidas_inicializacion_batchnorm.ipynb) | Seminario de estudiantes: funciones de pérdida (MSE, MAE, entropía cruzada), inicialización de pesos (Xavier, He) y *batch norm*; guion, demos, referencias y preguntas para cada grupo |
+| 10 | [sem10_entrenar_bien.ipynb](clases/sem10_entrenar_bien.ipynb) | Entrenar bien: el valle angosto, *momentum*, Adam y AdamW; tasa de aprendizaje y *schedules* (coseno, calentamiento); sobreajuste con *early stopping*, *dropout* y *weight decay*; una receta para el Sprint 1 |
 
 ## Tareas
 
