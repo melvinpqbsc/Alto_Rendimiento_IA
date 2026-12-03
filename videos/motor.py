@@ -1125,10 +1125,18 @@ PRONUNCIACION = {
     "Szegedy": "Ségedi",
     "layer norm": "léyer nórm",
     "dropout": "dróp-aut",
-    "early stopping": "érli stóping",
     "unsqueeze": "an-skuís",
     "apply": "aplái",
     "eval": "ivál",
+    "train": "tréin",
+    "AdamW": "Ádam dóble ve",
+    "Adam": "Ádam",
+    "momentum": "moméntum",
+    "ping-pong": "pin pon",
+    "SGD": "ese ge de",
+    "schedules": "skédiuls",
+    "schedule": "skédiul",
+    "scheduler": "skédiuler",
 }
 
 
