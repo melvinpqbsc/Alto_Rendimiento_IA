@@ -28,3 +28,4 @@ El cronograma completo, con las fechas y lo que se entrega cada semana, está en
 | B3 | [B3_regresion_desde_cero.ipynb](tareas/B3_regresion_desde_cero.ipynb) | 7 |
 | P1 | [P1_autograd_desde_cero.ipynb](tareas/P1_autograd_desde_cero.ipynb) | 8 |
 | P2 | [P2_ablacion_fashion_mnist.ipynb](tareas/P2_ablacion_fashion_mnist.ipynb) | 9 |
+| P3 | [P3_carrera_optimizadores.ipynb](tareas/P3_carrera_optimizadores.ipynb) | 11 |
