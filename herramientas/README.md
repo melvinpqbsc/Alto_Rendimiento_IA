@@ -68,12 +68,22 @@ Descarga cada repositorio tal como está en ese momento a `herramientas/recolecc
 
 ## Tabla de posiciones de un sprint
 
-Los sprints se entregan con un `predicciones.csv` (columnas `id,Churn`, una fila por cliente de `test.csv`) en la carpeta del sprint. Después de recolectar:
+Los sprints se entregan con un `predicciones.csv` en la carpeta del sprint, con una fila por ejemplo del conjunto de prueba:
+
+| Sprint | Columnas | Métrica de la tabla | Etiquetas ocultas |
+|---|---|---|---|
+| Sprint0 | `id,Churn` (0 o 1) | F1 de la clase 1; también accuracy, precisión y *recall* | `Nivel_Intermedio/test_oculto/Sprint0_etiquetas.csv` |
+| Sprint1 | `id,label` (de 0 a 9) | accuracy | `Nivel_Intermedio/test_oculto/Sprint1_etiquetas.csv` |
+
+Después de recolectar, `--trabajo` elige la carpeta, la columna y la métrica:
 
 ```bash
-python herramientas/recolectar_entregas.py herramientas/estudiantes.csv --trabajo Sprint0 --nivel Intermedio
-python herramientas/calificar_sprint.py herramientas/recolecciones/<fecha_hora>_Sprint0 Nivel_Intermedio/test_oculto/Sprint0_etiquetas.csv
+python herramientas/recolectar_entregas.py herramientas/estudiantes.csv --trabajo Sprint1 --nivel Intermedio
+python herramientas/calificar_sprint.py herramientas/recolecciones/<fecha_hora>_Sprint1 Nivel_Intermedio/test_oculto/Sprint1_etiquetas.csv --trabajo Sprint1
 ```
 
-Compara cada `predicciones.csv` con las etiquetas ocultas, imprime la tabla ordenada por F1 de la clase 1 y la guarda en `tabla_posiciones.csv` dentro de la recolección. Los archivos con un formato que no sirve (ids que faltan, valores que no son 0 o 1) quedan al final, sin puntaje y con el motivo. Las etiquetas viven solo en `test_oculto/`, que está en `.gitignore`: si se suben al repositorio público, el sprint queda resuelto para todos.
+Compara cada `predicciones.csv` con las etiquetas ocultas, imprime la tabla ordenada por la métrica del sprint y la guarda en `tabla_posiciones.csv` dentro de la recolección. Con accuracy, al pie de la tabla indica qué diferencia entre dos puestos puede ser solo suerte. Los archivos con un formato que no sirve (ids que faltan o se repiten, valores que no son clases válidas) quedan al final, sin puntaje y con el motivo. Para un sprint nuevo, agrega su columna y su métrica a `SPRINTS`, al principio del script, o pásalas con `--columna` y `--metrica`.
 
+El Sprint 1 se hace en clase. Cuando digas "tiempo", recolecta y califica en el momento: la tabla abre la retrospectiva.
+
+Las etiquetas viven solo en `test_oculto/`, que está en `.gitignore`: si se suben al repositorio público, el sprint queda resuelto para todos.
