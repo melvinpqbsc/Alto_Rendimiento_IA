@@ -29,3 +29,4 @@ El cronograma completo, con las fechas y lo que se entrega cada semana, está en
 | P1 | [P1_autograd_desde_cero.ipynb](tareas/P1_autograd_desde_cero.ipynb) | 8 |
 | P2 | [P2_ablacion_fashion_mnist.ipynb](tareas/P2_ablacion_fashion_mnist.ipynb) | 9 |
 | P3 | [P3_carrera_optimizadores.ipynb](tareas/P3_carrera_optimizadores.ipynb) | 11 |
+| Sprint1 | [Sprint1_adivina_el_dibujo.ipynb](tareas/Sprint1_adivina_el_dibujo.ipynb) (datos en [`Sprint1_datos/`](tareas/Sprint1_datos/)), sprint en clase | 11 |
